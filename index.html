@@ -349,7 +349,7 @@ let seeded = false;
 
 // ── Helpers ───────────────────────────────────────────────────────────────
 const fmt = n => '$' + Number(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-function today() { return new Date().toISOString().slice(0,10); }
+function today() { return new Date().toLocaleDateString('sv-SE'); }
 function getWeekStart(ds) {
   const d = new Date(ds+'T12:00:00'), day=d.getDay(), m=new Date(d);
   m.setDate(d.getDate()-((day+6)%7)); return m.toISOString().slice(0,10);
